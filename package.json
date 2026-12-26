@@ -1,0 +1,86 @@
+{
+  "name": "a11ygate",
+  "displayName": "A11yGate — WCAG 2.2 AA, EU EAA & ADA Title II Linter",
+  "description": "Local zero-cloud accessibility linter & Quick Fixes for HTML, JSX, TSX, Vue, Svelte & CSS. Pro/Agency unlocks unlimited CI workspace scans and client-ready VPAT / EN 301 549 reports.",
+  "version": "1.0.0",
+  "publisher": "quarterkit",
+  "homepage": "https://a11ygate.pages.dev/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/damiensebc/a11ygate-action.git"
+  },
+  "license": "MIT",
+  "icon": "assets/icon-128.png",
+  "engines": {
+    "vscode": "^1.85.0",
+    "node": ">=20"
+  },
+  "categories": [
+    "Linters",
+    "Testing",
+    "Programming Languages"
+  ],
+  "keywords": [
+    "accessibility",
+    "wcag",
+    "wcag-2-2",
+    "eaa",
+    "en-301-549",
+    "ada-title-ii",
+    "vpat",
+    "a11y",
+    "linter"
+  ],
+  "main": "./src/extension.cjs",
+  "activationEvents": [
+    "onLanguage:html",
+    "onLanguage:javascriptreact",
+    "onLanguage:typescriptreact",
+    "onLanguage:vue",
+    "onLanguage:svelte",
+    "onLanguage:css"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "a11ygate.scanCurrentFile",
+        "title": "A11yGate: Scan Current File (WCAG 2.2 / EAA)"
+      },
+      {
+        "command": "a11ygate.activateLicense",
+        "title": "A11yGate: Activate Solo / Agency License Key"
+      },
+      {
+        "command": "a11ygate.exportComplianceReport",
+        "title": "A11yGate: Export VPAT / EN 301 549 Compliance Report (Pro)"
+      }
+    ],
+    "configuration": {
+      "title": "A11yGate",
+      "properties": {
+        "a11ygate.licenseKey": {
+          "type": "string",
+          "default": "",
+          "description": "Optional AGATE-SOLO-XXXX-CCCC or AGATE-AGENCY-XXXX-CCCC license key unlocking unlimited workspace scans & VPAT/EN 301 549 exports."
+        },
+        "a11ygate.verifyEndpoint": {
+          "type": "string",
+          "default": "https://regcalc-compliance-api.damiensebc.workers.dev/v1/license/verify",
+          "description": "Remote license verification endpoint (falls back to offline FNV-1a checksum when offline)."
+        },
+        "a11ygate.scanOnSave": {
+          "type": "boolean",
+          "default": true,
+          "description": "Automatically lint open HTML/JSX/TSX/Vue/Svelte/CSS files on save."
+        }
+      }
+    }
+  },
+  "bin": {
+    "a11ygate": "./src/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test tests/a11ygate.test.mjs",
+    "package": "node scripts/package-vsix.mjs"
+  }
+}

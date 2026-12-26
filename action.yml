@@ -1,0 +1,37 @@
+name: "A11yGate WCAG 2.2 & EU EAA Audit"
+description: "Static WCAG 2.2 AA, EU Accessibility Act (EN 301 549) & US ADA Title II PR gate and VPAT report generator (zero cloud uploads)."
+author: "QuarterKit"
+branding:
+  icon: "shield"
+  color: "blue"
+inputs:
+  dir:
+    description: "Directory to scan recursively"
+    required: false
+    default: "."
+  fail-on:
+    description: "Fail CI when violations meet severity (critical, serious, moderate, none)"
+    required: false
+    default: "critical"
+  license-key:
+    description: "Optional AGATE-SOLO or AGATE-AGENCY key unlocking unlimited files & VPAT reports"
+    required: false
+    default: ""
+  out-md:
+    description: "Optional output path for Markdown VPAT report (requires license key)"
+    required: false
+    default: ""
+  out-html:
+    description: "Optional output path for print-ready HTML VPAT report (requires license key)"
+    required: false
+    default: ""
+outputs:
+  score:
+    description: "Accessibility readiness score (0-100)"
+  total-issues:
+    description: "Total static WCAG violations found"
+  eaa-compliant:
+    description: "true when zero static issues remain"
+runs:
+  using: "node20"
+  main: "src/cli.mjs"
