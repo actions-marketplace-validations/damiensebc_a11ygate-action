@@ -1,5 +1,5 @@
 name: "A11yGate WCAG 2.2 & EU EAA Audit"
-description: "Static WCAG 2.2 AA, EU Accessibility Act (EN 301 549) & US ADA Title II PR gate and VPAT report generator (zero cloud uploads)."
+description: "WCAG 2.2 AA, EU EAA (EN 301 549) & US ADA Title II PR gate and VPAT report generator."
 author: "QuarterKit"
 branding:
   icon: "shield"
