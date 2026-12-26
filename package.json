@@ -4,7 +4,7 @@
   "description": "Local zero-cloud accessibility linter & Quick Fixes for HTML, JSX, TSX, Vue, Svelte & CSS. Pro/Agency unlocks unlimited CI workspace scans and client-ready VPAT / EN 301 549 reports.",
   "version": "1.0.0",
   "publisher": "quarterkit",
-  "homepage": "https://a11ygate.pages.dev/",
+  "homepage": "https://a11ygate-2yu.pages.dev/",
   "repository": {
     "type": "git",
     "url": "https://github.com/damiensebc/a11ygate-action.git"

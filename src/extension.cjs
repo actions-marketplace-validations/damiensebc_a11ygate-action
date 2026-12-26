@@ -18,7 +18,7 @@ const SUPPORTED_LANGS = new Set([
   "css",
 ]);
 
-const UPGRADE_URL = "https://a11ygate.pages.dev/#pricing";
+const UPGRADE_URL = "https://a11ygate-2yu.pages.dev/#pricing";
 
 let scannerModPromise = null;
 let licenseModPromise = null;

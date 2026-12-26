@@ -2,7 +2,7 @@
 
 Zero-cloud static accessibility linter & Quick Fixes for **VS Code / Open VSX** and **GitHub Actions**.
 
-- **Website & Live Scanner:** https://a11ygate.pages.dev/
+- **Website & Live Scanner:** https://a11ygate-2yu.pages.dev/
 - **GitHub Action & Releases:** https://github.com/damiensebc/a11ygate-action
 
 ## Free vs Solo / Agency
